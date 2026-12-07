@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.16.0](https://github.com/kleister/kleister-infra/compare/v1.15.0...v1.16.0) (2026-12-07)
+
+### Dependencies
+
+* **minor:** update terraform aws to ~> 6.75.0 ([#518](https://github.com/kleister/kleister-infra/issues/518)) ([b3c83ef](https://github.com/kleister/kleister-infra/commit/b3c83efa41c8609e2f965305a609f1cb9d17f18f))
+* **minor:** update terraform cloudflare to ~> 5.30.0 ([#519](https://github.com/kleister/kleister-infra/issues/519)) ([c9c3918](https://github.com/kleister/kleister-infra/commit/c9c39187ff2c253527acb518e26d10c31522a2be))
+* **mise:** update dependency prek to v0.6.0 ([#516](https://github.com/kleister/kleister-infra/issues/516)) ([480fe45](https://github.com/kleister/kleister-infra/commit/480fe45e6524d068fac6d2aa50f29ca408e0c0ac))
+* **mise:** update dependency prek to v0.6.1 ([#520](https://github.com/kleister/kleister-infra/issues/520)) ([ff025d1](https://github.com/kleister/kleister-infra/commit/ff025d1b0ba43b22ebc5b43ff09f7fe25943e4bb))
+* **mise:** update dependency terraform to v1.17.3 ([#517](https://github.com/kleister/kleister-infra/issues/517)) ([e31600f](https://github.com/kleister/kleister-infra/commit/e31600ffc6e189efa9c0cca48abf0f12e80c2c6b))
+
 ## [1.15.0](https://github.com/kleister/kleister-infra/compare/v1.14.0...v1.15.0) (2026-11-30)
 
 * automated release update [skip ci] ([0d66a0d](https://github.com/kleister/kleister-infra/commit/0d66a0d5e2a17b3220849e1828cebae2603a6ec1))
